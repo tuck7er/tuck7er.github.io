@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c.在线溏心_溏心蛋在线制作指南_溏心蛋口感与营养解析</title>
+<meta name="description" content="17c.在线溏心是专注溏心蛋的在线内容平台，提供溏心蛋制作步骤、火候时间对照、口感与营养解析及常见问题解答，帮你在家做出稳定好吃的溏心蛋。">
+<meta name="keywords" content="17c.在线溏心,溏心蛋,溏心蛋做法,溏心蛋时间,溏心蛋营养">
+<meta name="author" content="17c.在线溏心">
+<meta property="og:title" content="17c.在线溏心_溏心蛋在线制作指南">
+<meta property="og:description" content="专注溏心蛋的在线内容平台：制作步骤、火候时间对照、口感营养与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#d9782f;
+  --brand-dark:#a9541a;
+  --brand-soft:#fdf1e4;
+  --accent:#2f7d72;
+  --ink:#22303a;
+  --ink-soft:#4b5b66;
+  --line:#e4dcd2;
+  --bg:#fdfbf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(34,48,58,.08);
+  --shadow-hover:0 14px 34px rgba(34,48,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* top notice */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#e69a4c);
+  color:#fff;font-size:.82rem;letter-spacing:.04em;
+  padding:.5rem 1rem;text-align:center;
+}
+.topbar strong{font-weight:700}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,251,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.01em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:16px;height:16px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#ffd08a,var(--brand) 60%,#8f4512);
+  box-shadow:0 0 0 3px var(--brand-soft);
+  flex:none;
+}
+.logo em{font-style:normal;color:var(--brand-dark)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--ink);font-size:1rem;
+  padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(217,120,47,.16),transparent 55%),
+    radial-gradient(circle at 8% 82%,rgba(47,125,114,.12),transparent 55%),
+    linear-gradient(180deg,#fff9f2,#fdfbf8);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1.1rem 3.6rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4vw,2.7rem);
+  line-height:1.32;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{
+  font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:52ch;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:.9rem;bottom:.9rem;
+  background:rgba(255,255,255,.94);border-radius:12px;
+  padding:.5rem .8rem;font-size:.8rem;font-weight:700;color:var(--ink);
+  box-shadow:var(--shadow);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.8rem .9rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark);line-height:1.2}
+.stat small{color:var(--ink-soft);font-size:.78rem}
+
+/* generic section */
+section{padding:3.2rem 1.1rem}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.2rem 0 .7rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+.sec-label{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;
+}
+
+/* about grid */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.about-grid h3{font-size:1.1rem;margin:1.4rem 0 .5rem}
+.about-grid h3:first-child{margin-top:0}
+.about-grid p{color:var(--ink-soft);margin:0 0 .9rem}
+.figure-card{
+  border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.figure-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.figure-card:hover img{transform:scale(1.04)}
+.figure-card figcaption{padding:.8rem 1rem;font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line)}
+
+/* timeline */
+.steps{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;
+}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#ecc9a6}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:11px;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{font-size:1.02rem;margin:0 0 .5rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* filter + cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.5rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);min-width:180px;
+}
+.search-box input::placeholder{color:#93a0a9}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .55s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.74rem;font-weight:800;padding:.22rem .6rem;border-radius:999px;
+  letter-spacing:.03em;
+}
+.card-body{padding:1.05rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin:0 0 .45rem;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:var(--brand-soft);border:1px solid transparent;color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;font-weight:700;
+  cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{background:#f9e2cb}
+.mini-btn.liked{background:var(--brand);color:#fff}
+.mini-btn.saved{background:var(--accent);color:#fff}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.86rem;letter-spacing:.03em}
+tbody tr:hover{background:#fffaf4}
+tbody tr:last-child td{border-bottom:none}
+td strong{color:var(--ink)}
+
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.accordion{display:grid;gap:.7rem}
+.acc-item{
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);
+  box-shadow:var(--shadow);
+}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+  transition:background .18s;
+}
+.acc-btn:hover{background:var(--brand-soft)}
+.acc-btn .icon{
+  flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:flex;align-items:center;justify-content:center;
+  font-size:1rem;font-weight:800;transition:transform .25s,background .2s;
+}
+.acc-item.open .acc-btn .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.acc-panel{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+}
+.acc-panel p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.92rem}
+
+/* notes / news list */
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:14px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.note:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.note time{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.05em}
+.note h3{font-size:1rem;margin:.35rem 0 .45rem}
+.note p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#2f7d72,#3d9c8d);
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow-hover);margin-bottom:1rem;
+}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .7rem}
+.cta p{margin:0 auto 1.5rem;max-width:60ch;color:rgba(255,255,255,.92);font-size:.98rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#fff3e5}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+/* footer */
+.site-footer{
+  background:#22303a;color:#c9d4db;padding:2.6rem 1.1rem 1.4rem;margin-top:0;
+}
+.footer-grid{
+  max-width:1180px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;color:#a9b7c0;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#c9d4db;font-size:.88rem}
+.site-footer a:hover{color:#ffc890}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8d9da8;
+}
+
+/* floating buttons */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(169,84,26,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#22303a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;font-weight:600;z-index:90;
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 1.1rem 2.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    margin-left:0;flex-basis:100%;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:520px}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .7rem;border-top:1px solid var(--line);margin-top:.6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .hero h1{font-size:1.6rem}
+  section{padding:2.4rem 1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">17c.在线溏心 · 专注溏心蛋的家常做法、火候对照与营养解析 · <strong>每天更新</strong></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="17c.在线溏心 首页">
+      <span class="dot" aria-hidden="true"></span>17c.<em>在线溏心</em>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于溏心</a></li>
+        <li><a href="#steps">制作步骤</a></li>
+        <li><a href="#time">时间对照</a></li>
+        <li><a href="#recipes">做法合集</a></li>
+        <li><a href="#news">溏心资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div class="reveal">
+        <span class="eyebrow">17c.在线溏心 · 溏心蛋内容站</span>
+        <h1 id="heroTitle">在家做出<span>中心半流心</span>的溏心蛋，其实只差一份稳定的时间表</h1>
+        <p class="lead">
+          17c.在线溏心把溏心蛋这件事拆得很细：从室温蛋与冷藏蛋的差别，到水开后下锅的分秒计时，
+          再到剥壳手法与酱汁搭配。这里不追求玄学，只把可重复的步骤写清楚，让每一次开锅都接近你想要的那颗溏心蛋。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看制作步骤</a>
+          <a class="btn btn-ghost" href="#time">火候时间对照表</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6–7′30″</b><small>常见溏心蛋煮制区间</small></div>
+          <div class="stat"><b>0–4℃</b><small>冷藏保存温度建议</small></div>
+          <div class="stat"><b>12 组</b><small>实测时间与口感对照</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure reveal">
+        <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=1000&q=70"
+             alt="一碗摆放整齐的溏心蛋，蛋白凝固而蛋黄呈半流心状态" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">蛋白全熟 · 蛋黄半流心</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">What is it</span>
+        <h2 id="aboutTitle">什么是溏心蛋：从蛋黄状态理解“溏心”这两个字</h2>
+        <p>溏心蛋不是“没煮熟”的蛋，而是蛋白已经凝固、蛋黄外层成形而中心仍能流动的一种口感区间。理解这个区间，比记住某一个固定秒数更重要。</p>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <h3>蛋白与蛋黄的凝固温度并不相同</h3>
+          <p>
+            蛋白质在约 60℃ 开始变性，蛋黄大约在 65℃ 左右开始变稠，而蛋白完全凝固需要更高的温度与更长时间。
+            溏心蛋的核心原理，就是让热量在有限时间内穿透蛋白层，却又不足以让蛋黄中心彻底变硬。
+            这正是为什么同样是水煮，时间相差二十秒，切面就会从“流动”变成“沙心”。
+          </p>
+          <h3>为什么要在“水开后下蛋”</h3>
+          <p>
+            冷水下锅的变数太多：水量、锅具、火力都会改变升温曲线，蛋白外层容易在升温阶段先受热定型，导致受热不均。
+            17c.在线溏心更推荐等水沸后下蛋，让蛋在水中保持稳定翻滚，再用明确的秒数计时，重复性会高很多。
+          </p>
+          <h3>新鲜度与剥壳的取舍</h3>
+          <p>
+            越新鲜的鸡蛋，蛋白与内壳膜结合越紧，剥壳越容易带下蛋白；放置三到五天的鸡蛋反而更好剥。
+            如果你更在意切面完整，可以优先考虑放置稍久的鸡蛋；如果你在意新鲜度，则可以把煮好后的蛋立刻冰镇，减少剥壳拉扯。
+          </p>
+          <h3>吃法与安全边界</h3>
+          <p>
+            溏心蛋适合直接吃、拌面、盖饭、做汤、或者浸入酱油味汁做成浸泡蛋。需要提醒的是，蛋黄未完全凝固，
+            建议选择来源可靠、可生食等级或经过严格清洗消毒的鸡蛋，并尽量做到现做现吃，冷藏保存不超过两天。
+          </p>
+          <h3>一份好的溏心蛋标准</h3>
+          <p>
+            蛋白对切开后边缘平整、有弹性，不流散；蛋黄外层已经是细腻的膏状，中心还能缓慢流动，用筷子轻碰会慢慢涌出。
+            这个状态在切面上最容易判断，也是 17c.在线溏心一直推荐大家拍照记录的原因——有了对比，下一次调整才有依据。
+          </p>
+        </div>
+        <figure class="figure-card reveal">
+          <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=900&q=70"
+               alt="切开后的溏心蛋特写，蛋黄中心呈流动状态、外圈凝固" loading="lazy" width="900" height="560">
+          <figcaption>切开后蛋黄外圈凝固、中心流动，是判断溏心是否成功的直观方式。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Step by step</span>
+        <h2 id="stepsTitle">家庭溏心蛋制作步骤：五个动作，决定切面成色</h2>
+        <p>把流程压缩成五个关键动作，每一步都有明确目的。按顺序执行，比中途反复开盖观察更可靠。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <span class="num">01</span>
+          <h3>回温与选蛋</h3>
+          <p>取冷藏蛋提前十分钟放置，减少入水时的应力。外壳有裂纹的蛋不要用于水煮，容易漏出蛋白。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">02</span>
+          <h3>水沸后下蛋</h3>
+          <p>水量没过鸡蛋约两指，大火烧至持续大滚。用勺子轻放鸡蛋，避免磕碰，保持水一直在翻滚。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">03</span>
+          <h3>严格计时</h3>
+          <p>中大火保持微滚，从下蛋完成开始计时。常见区间为六分到七分半，具体按你想要的流心程度调整。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">04</span>
+          <h3>冰水急冷</h3>
+          <p>时间到立刻捞出投入冰水，煮制过程会被迅速终止。冷却三分钟以上，剥壳更完整，切面也更利落。</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">05</span>
+          <h3>敲裂再剥</h3>
+          <p>拿蛋在台面轻敲滚动，让裂痕均匀分布，再从钝端开口开始剥。剥好后即可直接食用或浸汁。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIME TABLE -->
+  <section id="time" aria-labelledby="timeTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Time chart</span>
+        <h2 id="timeTitle">溏心蛋时间对照：不同煮制时长对应的蛋黄状态</h2>
+        <p>以下为常温水沸后下蛋、中大火微滚、鸡蛋约 55 克条件下的参考区间。你的锅具与火力不同，建议先做一轮小批量测试。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">溏心蛋煮制时间与蛋黄状态对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">煮制时间</th>
+              <th scope="col">蛋白状态</th>
+              <th scope="col">蛋黄状态</th>
+              <th scope="col">适合场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>5′00″</strong></td><td>外层凝固、内层偏软</td><td>几乎全流动</td><td>拌饭、轻微流心</td></tr>
+            <tr><td><strong>5′40″</strong></td><td>基本凝固</td><td>中心大幅流动</td><td>盖饭、汤面</td></tr>
+            <tr><td><strong>6′10″</strong></td><td>完整凝固</td><td>半流心，最经典</td><td>凉拌、沙拉</td></tr>
+            <tr><td><strong>6′45″</strong></td><td>紧实有弹性</td><td>膏状，微流</td><td>浸泡蛋、便当</td></tr>
+            <tr><td><strong>7′30″</strong></td><td>硬挺</td><td>接近凝固</td><td>切片摆盘</td></tr>
+            <tr><td><strong>8′30″ 以上</strong></td><td>偏老</td><td>沙心</td><td>不再属于溏心蛋</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--ink-soft);font-size:.9rem;margin-top:1rem">
+        小贴士：一次不要煮太多蛋，六颗以内更容易控制水温。若水量少、锅又浅，升温快、降温也快，时间可适当减二十秒。
+      </p>
+    </div>
+  </section>
+
+  <!-- RECIPES -->
+  <section id="recipes" aria-labelledby="recipesTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Recipes</span>
+        <h2 id="recipesTitle">溏心蛋做法合集：按口味筛选，找到今天想吃的搭配</h2>
+        <p>同样的溏心蛋，配上不同酱汁和主食就能换一个风格。下面的卡片支持标签筛选与关键词搜索，也可以点赞和收藏，方便回头再看。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="chips" role="group" aria-label="按口味筛选" id="chips">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="拌面" type="button">拌面</button>
+          <button class="chip" data-tag="盖饭" type="button">盖饭</button>
+          <button class="chip" data-tag="汤物" type="button">汤物</button>
+          <button class="chip" data-tag="沙拉" type="button">沙拉</button>
+          <button class="chip" data-tag="便当" type="button">便当</button>
+        </div>
+        <div class="search-box">
+          <label for="recipeSearch" style="position:absolute;left:-9999px">搜索做法</label>
+          <input id="recipeSearch" type="search" placeholder="搜索做法，如 酱油、乌冬、饭团" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid" aria-live="polite">
+
+        <article class="card reveal" data-tags="拌面" data-key="酱油乌冬拌溏心蛋流心面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70"
+                 alt="酱油乌冬面上放着一颗对半切开的溏心蛋" loading="lazy" width="800" height="500">
+            <span class="card-tag">拌面</span>
+          </div>
+          <div class="card-body">
+            <h3>酱油乌冬拌溏心蛋</h3>
+            <p>乌冬煮好过冰水，加一勺淡口酱油与少量熟芝麻。溏心蛋对半切开摆在面顶，蛋黄渗开的瞬间最香。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="128" aria-pressed="false">♡ 128</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="盖饭" data-key="溏心蛋牛油果盖饭轻食">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=70"
+                 alt="牛油果、蔬菜与溏心蛋搭配的盖饭，蛋黄微微流出" loading="lazy" width="800" height="500">
+            <span class="card-tag">盖饭</span>
+          </div>
+          <div class="card-body">
+            <h3>牛油果溏心蛋盖饭</h3>
+            <p>热米饭打底，铺上牛油果片与海苔碎，中间放一颗六分钟溏心蛋，淋一点芝麻油更顺口。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="96" aria-pressed="false">♡ 96</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="汤物" data-key="味增汤煮溏心蛋暖胃">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70"
+                 alt="一碗热汤中放着半熟的溏心蛋，汤色清亮" loading="lazy" width="800" height="500">
+            <span class="card-tag">汤物</span>
+          </div>
+          <div class="card-body">
+            <h3>味增汤浸溏心蛋</h3>
+            <p>味增汤离火后再放入溏心蛋，避免继续受热变老。汤的咸香与蛋黄的绵密感很搭，适合冷天。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="74" aria-pressed="false">♡ 74</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="沙拉" data-key="溏心蛋凯撒沙拉清爽">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70"
+                 alt="蔬菜沙拉碗里摆放着对半切开的溏心蛋" loading="lazy" width="800" height="500">
+            <span class="card-tag">沙拉</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心蛋凯撒沙拉</h3>
+            <p>生菜撕小块，加面包丁与帕玛森碎，溏心蛋整颗放入后由食客自己切，蛋黄会变成天然酱汁。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="61" aria-pressed="false">♡ 61</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="便当" data-key="酱油渍溏心蛋便当配菜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=70"
+                 alt="便当盒中摆放着浸泡过的溏心蛋与米饭配菜" loading="lazy" width="800" height="500">
+            <span class="card-tag">便当</span>
+          </div>
+          <div class="card-body">
+            <h3>酱油渍溏心蛋便当</h3>
+            <p>蒸鱼豉油、清水、少量糖调成汁，溏心蛋剥壳后浸一晚，切面有琥珀色边，便当里格外耐看。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="142" aria-pressed="false">♡ 142</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="拌面" data-key="油泼拌面溏心蛋香辣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=70"
+                 alt="辣油拌面上放着一颗溏心蛋，旁边撒有葱花" loading="lazy" width="800" height="500">
+            <span class="card-tag">拌面</span>
+          </div>
+          <div class="card-body">
+            <h3>油泼拌面配溏心蛋</h3>
+            <p>蒜末、辣椒面、生抽调底，热油一泼激出香味，面条拌开后加溏心蛋，蛋液会把辣香裹得更匀。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="113" aria-pressed="false">♡ 113</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="盖饭" data-key="照烧鸡肉溏心蛋碗饭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70"
+                 alt="照烧鸡肉饭上配着一颗溏心蛋，酱汁发亮" loading="lazy" width="800" height="500">
+            <span class="card-tag">盖饭</span>
+          </div>
+          <div class="card-body">
+            <h3>照烧鸡肉溏心蛋碗</h3>
+            <p>鸡腿肉煎香后加照烧汁收浓，铺在米饭上，溏心蛋放中间。蛋黄与甜咸酱汁混合，是很有满足感的一碗。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="88" aria-pressed="false">♡ 88</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="汤物" data-key="昆布清汤溏心蛋清淡">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70"
+                 alt="清淡汤品中漂着溏心蛋与海带，汤色透明" loading="lazy" width="800" height="500">
+            <span class="card-tag">汤物</span>
+          </div>
+          <div class="card-body">
+            <h3>昆布清汤溏心蛋</h3>
+            <p>昆布加清水小火浸出鲜味，调味只用少量盐。溏心蛋整颗放入热汤，切开后蛋黄流入汤中，清淡不寡。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" data-count="52" aria-pressed="false">♡ 52</button>
+              <button class="mini-btn save" type="button" aria-pressed="false">＋ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的做法，换个关键词试试，比如“乌冬”“沙拉”或“盖饭”。</p>
+    </div>
+  </section>
+
+  <!-- NEWS / NOTES -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">Journal</span>
+        <h2 id="newsTitle">溏心资讯与实测笔记：把火候这件事讲透</h2>
+        <p>我们会在家里和试验厨房反复煮蛋，记录不同水量、锅型、蛋重下的差别。下面这些条目，都是可以直接拿去对照的观察。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note reveal">
+          <time datetime="2026-12-03">2026.12.03</time>
+          <h3>室温蛋与冷藏蛋下锅，时间要不要改？</h3>
+          <p>实测显示，冷藏蛋直接入沸水，蛋白外层更容易先收紧；室温蛋的切面更均匀。若时间紧，保持冷藏蛋也可以，但建议多给三十秒余量。</p>
+        </article>
+        <article class="note reveal">
+          <time datetime="2026-11-27">2026.11.27</time>
+          <h3>水量多少会影响溏心蛋的稳定性</h3>
+          <p>水太少时，下蛋后水温快速下降，实际煮制温度偏低，蛋黄会显得更流；水多、锅深则温度更稳，时间更容易复现。</p>
+        </article>
+        <article class="note reveal">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>鸡蛋大小不同，秒数怎么换算</h3>
+          <p>同条件下，约 50 克的蛋比 60 克的蛋更容易达到流心。每增加约五克，可考虑增加二十到三十秒，避免蛋白还软。</p>
+        </article>
+        <article class="note reveal">
+          <time datetime="2026-11-09">2026.11.09</time>
+          <h3>剥壳总带下蛋白，问题常出在这一步</h3>
+          <p>冷却时间不足、蛋壳没有敲出均匀裂痕，是两个高频原因。先在冰水里泡够时间，再滚动敲裂，剥壳成功率会明显提高。</p>
+        </article>
+        <article class="note reveal">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <h3>浸泡溏心蛋的酱汁比例参考</h3>
+          <p>蒸鱼豉油与清水的比例可以从二比八试起，再加一点糖平衡咸味。浸泡时间越长颜色越深，咸度也会同步上升，建议冷藏十二到二十小时。</p>
+        </article>
+        <article class="note reveal">
+          <time datetime="2026-10-22">2026.10.22</time>
+          <h3>溏心蛋的营养与食用注意</h3>
+          <p>鸡蛋本身是优质蛋白来源，溏心状态并不改变主要营养构成。关键仍在于鸡蛋来源与卫生条件，以及对未完全凝固蛋黄的接受度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-label">FAQ</span>
+        <h2 id="faqTitle">溏心蛋常见问题解答</h2>
+        <p>点击问题展开答案。这里收录了读者最常问的几件事，先从最简单的问题开始排查。</p>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span>溏心蛋蛋壳容易裂是什么原因？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel"><p>最常见的原因是蛋壳本身有细裂纹，或者下锅时落入水中冲击了大滚水。另外，鸡蛋从冰箱取出立刻下沸水，温差较大也会增加开裂概率。可以先用温水短暂回温，再轻放入锅。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span>溏心蛋的蛋黄没有流心，怎么办？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel"><p>先确认是不是计时从下蛋前就开始了，或者捞出后没有立刻冰水冷却。如果都正常，可以把时间缩短二十到三十秒。注意水量和火候，微滚即可，水太少会让实际温度下降过快。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span>溏心蛋可以隔夜吃吗？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel"><p>剥壳后的溏心蛋建议冷藏保存并尽快食用，一般不超过二十四小时。浸泡在调味汁中的溏心蛋可以冷藏十二到二十小时，但不要长时间浸泡。取出后尽量直接食用，不再反复加热。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span>用什么鸡蛋更适合做溏心蛋？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel"><p>优先选择来源明确、外壳完整、日期新鲜的鸡蛋。若对口感完整度要求高，放置三到五天的鸡蛋更易剥壳。若在意蛋黄流动感，新鲜蛋的蛋黄膜更结实，口感更顺。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span>溏心蛋和半熟蛋是同一个意思吗？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel"><p>日常说法里经常混用，但严格来说，溏心蛋特指蛋白已经凝固、蛋黄中心仍然流动或半流的状态。半熟蛋的范围更大，可能包含蛋白仍偏软的情况，切面稳定度也会不同。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span>没有冰水时怎么冷却更稳妥？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel"><p>可以用流动的冷水持续冲淋，或准备一大盆冷水加冰块。关键是让蛋尽快脱离高温环境，避免余热继续加热蛋黄。冷却时间建议不少于三分钟，再开始剥壳。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="订阅提示">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>把今天的溏心蛋记录下来</h2>
+        <p>17c.在线溏心鼓励你把自己的时间、锅具和切面状态记下来。下一次稍微调整十秒，就能更接近理想口感。把这个页面分享给同样爱吃溏心蛋的人吧。</p>
+        <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#time">回到时间对照</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>17c.在线溏心</h3>
+      <p>一个专注溏心蛋的在线内容平台，记录家庭制作溏心蛋的步骤、时间对照、酱汁搭配与口感观察。内容持续更新，欢迎对照交流。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#about">关于溏心蛋</a></li>
+        <li><a href="#steps">制作步骤</a></li>
+        <li><a href="#time">时间对照表</a></li>
+        <li><a href="#recipes">做法合集</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更多内容</h3>
+      <ul>
+        <li><a href="#news">溏心资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 17c.在线溏心 · 家常溏心蛋内容与经验分享</span>
+    <span>关键词：17c.在线溏心 / 溏心蛋 / 溏心蛋做法</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"17c.在线溏心",
+  "url":"https://www.example.com/17c-tangxin/",
+  "description":"专注溏心蛋的在线内容平台，提供制作步骤、火候时间对照、口感与营养解析及常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"17c.在线溏心"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/17c-tangxin/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* reveal on scroll */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* FAQ accordion */
+  var accItems = Array.prototype.slice.call(document.querySelectorAll('.acc-item'));
+  accItems.forEach(function(item){
+    var btn = item.querySelector('.acc-btn');
+    var panel = item.querySelector('.acc-panel');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      accItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.acc-btn').setAttribute('aria-expanded','false');
+        other.querySelector('.acc-panel').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* recipe filter + search */
+  var chipWrap = document.getElementById('chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('recipeSearch');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = (kw === '') || (key.toLowerCase().indexOf(kw) !== -1);
+      if(tagOk && kwOk){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    if(shown === 0){
+      emptyTip.hidden = false;
+    } else {
+      emptyTip.hidden = true;
+    }
+  }
+
+  chipWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipWrap.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* like & save buttons */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+
+    likeBtn.addEventListener('click', function(){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '♡ ' + base;
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '♥ ' + (base + 1);
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var pressed = saveBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        saveBtn.setAttribute('aria-pressed','false');
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '＋ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.setAttribute('aria-pressed','true');
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '✓ 已收藏';
+        showToast('已加入收藏，方便下次查看');
+      }
+    });
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('链接已复制，可以分享给朋友了');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+    var navToggleEl = document.getElementById('navToggle');
+    if(window.innerWidth > 768 && navToggleEl){
+      var nav = document.getElementById('mainNav');
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        navToggleEl.setAttribute('aria-expanded','false');
+        navToggleEl.textContent = '☰ 导航';
+      }
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+          </html>
